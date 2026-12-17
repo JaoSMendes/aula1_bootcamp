@@ -1,10 +1,10 @@
-s = "engenharia de dados"
+s = input('Digite uma frase')
 contagem = {}
 
-for caractere in s:
-    if caractere in contagem:
-        contagem[caractere] += 1
+for c in s:
+    if c in contagem:
+        contagem[c] += 1
     else:
-        contagem[caractere] = 1
+        contagem[c] = 1
 
 print(contagem)
